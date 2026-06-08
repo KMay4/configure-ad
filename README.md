@@ -33,7 +33,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <img src="https://i.imgur.com/CFGUHgl.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-When runnimg Active Directory Domain Services(AD DS) on a Windows Server VM in Azure, compute reqirements are usually modest, but reliability is critical. We create a Virtual Machine (VM) in Azure for Active Directory (AD DS) because Active Directory requires a Windows Server operating system, and Azure VMs provide that server in trhe cloud.
+When running Active Directory Domain Services(AD DS) on a Windows Server VM in Azure, compute requirements are usually modest, but reliability is critical. We create a Virtual Machine (VM) in Azure for Active Directory (AD DS) because Active Directory requires a Windows Server operating system, and Azure VMs provide that server in the cloud.
 </p>
 <br />
 
@@ -49,6 +49,6 @@ PowerShell ISE is a graphical tool used to write, edit, test, and run Powershell
 <img src="https://i.imgur.com/T2UyEJM.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Here is where we can help our costumers to reset there passwords when locked out. For an example on how to use Powershell ISE. Step 1:Open PowerShell ISE, Step 2:Import the Active Directory Module, Step 3:Find the User (optional but recommended), Step 4:Reset the User Password, Step 5:Force User to Change Password at Next Login, Step 6:Unlock the Account (if Locked), Step 7:Verify the Account status.
+Here is where we can help our custumers to reset their passwords when locked out. For an example on how to use Powershell ISE; Step 1: Open PowerShell ISE, Step 2: Import the Active Directory Module, Step 3: Find the User (optional but recommended), Step 4: Reset the User Password, Step 5: Force User to Change Password at Next Login, Step 6: Unlock the Account (if Locked), Step 7: Verify the Account status.
 </p>
 <br />
